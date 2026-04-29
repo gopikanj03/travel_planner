@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# Test / cache
+.pytest_cache/
+.cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# OS files
+Thumbs.db
+.DS_Store
